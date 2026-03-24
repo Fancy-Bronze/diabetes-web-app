@@ -1,0 +1,10 @@
+tensorflow
+flask
+pandas
+scikit-learn
+flask-wtf
+bootstrap-flask
+gunicorn
+google-api-python-client==1.7.9
+python-dotenv
+requests
